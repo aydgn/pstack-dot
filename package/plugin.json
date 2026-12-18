@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "pstack-dot",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Unofficial skills-only adaptation of Lauren Tan’s PStack for ChatGPT and Dot.",
   "author": {
     "name": "Lauren Tan (upstream); private adaptation by Aydoğan Gökberk"
@@ -12,7 +12,7 @@
       "interface": {
         "displayName": "PStack for ChatGPT & Dot",
         "shortDescription": "PStack engineering skills",
-        "longDescription": "Selected PStack workflows for read-only engineering analysis, writing, design and review in ChatGPT and Dot. No server, scripts, or new account permissions.",
+        "longDescription": "Full upstream skill inventory adapted for ChatGPT and Dot. Tools are optional and confined to authorized workflows; no MCP server, bundled runtime scripts or new permissions.",
         "developerName": "Aydoğan Gökberk",
         "category": "Developer Tools",
         "capabilities": [],

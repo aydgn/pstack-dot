@@ -1,0 +1,302 @@
+{
+  "architect": {
+    "source": "https://github.com/cursor/plugins/blob/6ddd43568b1b1629fa4a51a7e834324e8fae88eb/pstack/skills/architect/SKILL.md",
+    "source_sha256": "aea83d7aa109eb73402182701b14c289844663ad9c8f959fedbef2df66787ce0",
+    "mode": "dot-runtime-adapter"
+  },
+  "arena": {
+    "source": "https://github.com/cursor/plugins/blob/6ddd43568b1b1629fa4a51a7e834324e8fae88eb/pstack/skills/arena/SKILL.md",
+    "source_sha256": "24366948a9546dcb7dfc15a5cf7a4571edd917a8c1efef060b458a0fad608053",
+    "mode": "dot-runtime-adapter"
+  },
+  "automate-me": {
+    "source": "https://github.com/cursor/plugins/blob/6ddd43568b1b1629fa4a51a7e834324e8fae88eb/pstack/skills/automate-me/SKILL.md",
+    "source_sha256": "ffdb2db6d56b29518f50837d4e5d9194034bb3a767d77eb76efe82351ab1489c",
+    "mode": "dot-runtime-adapter"
+  },
+  "benchmark-checklist": {
+    "source": "https://github.com/cursor/plugins/blob/6ddd43568b1b1629fa4a51a7e834324e8fae88eb/pstack/skills/benchmark-checklist/SKILL.md",
+    "source_sha256": "5efd79495e3eebf3b53814861330fe812458212958f8f009492e866c329161f6",
+    "mode": "dot-runtime-adapter"
+  },
+  "blast-radius": {
+    "source": "https://github.com/cursor/plugins/blob/6ddd43568b1b1629fa4a51a7e834324e8fae88eb/pstack/skills/blast-radius/SKILL.md",
+    "source_sha256": "4248d03e22365207d2e5f90c9542720f80a88a6b42fd542ef88dde3cf9f9223f",
+    "mode": "dot-runtime-adapter"
+  },
+  "bro": {
+    "source": "https://github.com/cursor/plugins/blob/6ddd43568b1b1629fa4a51a7e834324e8fae88eb/pstack/skills/bro/SKILL.md",
+    "source_sha256": "aa329d0ceeeecb6822a7174ad76bb07a7826a3c52ceb6a588dec4138815084bb",
+    "mode": "source-derived"
+  },
+  "correct": {
+    "source": "https://github.com/cursor/plugins/blob/6ddd43568b1b1629fa4a51a7e834324e8fae88eb/pstack/skills/correct/SKILL.md",
+    "source_sha256": "e347045d00c967a0b831ef883cc6ac79d21329aa10b5968637df95de7febf0ba",
+    "mode": "dot-runtime-adapter"
+  },
+  "create-formal-verification-skill": {
+    "source": "https://github.com/cursor/plugins/blob/6ddd43568b1b1629fa4a51a7e834324e8fae88eb/pstack/skills/create-formal-verification-skill/SKILL.md",
+    "source_sha256": "30ef0ac27612ecd16fdc081112113221d673053cef3f8603db11932193861211",
+    "mode": "dot-runtime-adapter"
+  },
+  "create-verification-skill": {
+    "source": "https://github.com/cursor/plugins/blob/6ddd43568b1b1629fa4a51a7e834324e8fae88eb/pstack/skills/create-verification-skill/SKILL.md",
+    "source_sha256": "d353973547bf8ad8977eca645f4cd4feaed0d32f4b43d1448f906b0a76c4d694",
+    "mode": "dot-runtime-adapter"
+  },
+  "figure-it-out": {
+    "source": "https://github.com/cursor/plugins/blob/6ddd43568b1b1629fa4a51a7e834324e8fae88eb/pstack/skills/figure-it-out/SKILL.md",
+    "source_sha256": "30693f2510b111128a6bae0d0ac35f97d972a30c0b84364dc87290b9fdc3b699",
+    "mode": "dot-runtime-adapter"
+  },
+  "how": {
+    "source": "https://github.com/cursor/plugins/blob/6ddd43568b1b1629fa4a51a7e834324e8fae88eb/pstack/skills/how/SKILL.md",
+    "source_sha256": "23d5cc79a449b9838242e7af5563aa8a4f0417bab136bbcc054b4bebc7284680",
+    "mode": "dot-runtime-adapter"
+  },
+  "in-your-own-words": {
+    "source": "https://github.com/cursor/plugins/blob/6ddd43568b1b1629fa4a51a7e834324e8fae88eb/pstack/skills/in-your-own-words/SKILL.md",
+    "source_sha256": "fa8ba74e27d7be371dc270ec78bbf816411477d0dfab185356c861ac8dd413ad",
+    "mode": "source-derived"
+  },
+  "interrogate": {
+    "source": "https://github.com/cursor/plugins/blob/6ddd43568b1b1629fa4a51a7e834324e8fae88eb/pstack/skills/interrogate/SKILL.md",
+    "source_sha256": "3f3c2e9b8cf6b180dba9f32a4aff85e5691b09805232468e37a0ba45437a9984",
+    "mode": "dot-runtime-adapter"
+  },
+  "ketchup": {
+    "source": "https://github.com/cursor/plugins/blob/6ddd43568b1b1629fa4a51a7e834324e8fae88eb/pstack/skills/ketchup/SKILL.md",
+    "source_sha256": "f2923ffd14f6fc778f75a47aaed1f317fb5fd00b5701ca769d6446c74106dead",
+    "mode": "dot-runtime-adapter"
+  },
+  "ketchup-video": {
+    "source": "https://github.com/cursor/plugins/blob/6ddd43568b1b1629fa4a51a7e834324e8fae88eb/pstack/skills/ketchup-video/SKILL.md",
+    "source_sha256": "027aed9a01adf208aeac3a134f47d12f7c1e42d6fea03095aedc2bae58cdcfd1",
+    "mode": "dot-runtime-adapter"
+  },
+  "maintain-formal-verification-skill": {
+    "source": "https://github.com/cursor/plugins/blob/6ddd43568b1b1629fa4a51a7e834324e8fae88eb/pstack/skills/maintain-formal-verification-skill/SKILL.md",
+    "source_sha256": "0c96f54293542d3818b68754562b338073958781a9684454611dca37592e2d2c",
+    "mode": "dot-runtime-adapter"
+  },
+  "maintain-verification-skill": {
+    "source": "https://github.com/cursor/plugins/blob/6ddd43568b1b1629fa4a51a7e834324e8fae88eb/pstack/skills/maintain-verification-skill/SKILL.md",
+    "source_sha256": "515c0eaa054b3f6be1b1fb06f2c2f173c80fddb58bbcac57576f89c479bc68e8",
+    "mode": "dot-runtime-adapter"
+  },
+  "make-bot-ui": {
+    "source": "https://github.com/cursor/plugins/blob/6ddd43568b1b1629fa4a51a7e834324e8fae88eb/pstack/skills/make-bot-ui/SKILL.md",
+    "source_sha256": "ad19d0bc6764287ec08c2521701974e7dac941f72e4d0fe81a24f4614494586f",
+    "mode": "dot-runtime-adapter"
+  },
+  "no-comments": {
+    "source": "https://github.com/cursor/plugins/blob/6ddd43568b1b1629fa4a51a7e834324e8fae88eb/pstack/skills/no-comments/SKILL.md",
+    "source_sha256": "054a46f2662c725add02d9e0440d8dcb4351f3bd0afcf797acc22a501b527b54",
+    "mode": "dot-runtime-adapter"
+  },
+  "no-prose": {
+    "source": "https://github.com/cursor/plugins/blob/6ddd43568b1b1629fa4a51a7e834324e8fae88eb/pstack/skills/no-prose/SKILL.md",
+    "source_sha256": "95434ab1187858c5f8025a2186d8dbef1b0791d3ea184e246fc1e6b8bbb8d070",
+    "mode": "dot-runtime-adapter"
+  },
+  "poteto-help": {
+    "source": "https://github.com/cursor/plugins/blob/6ddd43568b1b1629fa4a51a7e834324e8fae88eb/pstack/skills/poteto-help/SKILL.md",
+    "source_sha256": "6fe8944414549949da1f4ae23935c7b238a24c54a35b77314ce30d1a40614412",
+    "mode": "dot-runtime-adapter"
+  },
+  "poteto-mode": {
+    "source": "https://github.com/cursor/plugins/blob/6ddd43568b1b1629fa4a51a7e834324e8fae88eb/pstack/skills/poteto-mode/SKILL.md",
+    "source_sha256": "7aa026dc1fad7db0ea1ff39171e6b768ee99d03a7f46d0b9cd38973511251d81",
+    "mode": "dot-runtime-adapter"
+  },
+  "principle-attack-the-premise": {
+    "source": "https://github.com/cursor/plugins/blob/6ddd43568b1b1629fa4a51a7e834324e8fae88eb/pstack/skills/principle-attack-the-premise/SKILL.md",
+    "source_sha256": "831e916c540f4b6b720b7472aeea6e6ef93996655e36cc2517221f6f2081b480",
+    "mode": "dot-runtime-adapter"
+  },
+  "principle-boundary-discipline": {
+    "source": "https://github.com/cursor/plugins/blob/6ddd43568b1b1629fa4a51a7e834324e8fae88eb/pstack/skills/principle-boundary-discipline/SKILL.md",
+    "source_sha256": "c02c26cca3906bfd57829535f8fa7ee9e00df037b4dbb24e5f85ec9e12710b48",
+    "mode": "source-derived"
+  },
+  "principle-build-the-lever": {
+    "source": "https://github.com/cursor/plugins/blob/6ddd43568b1b1629fa4a51a7e834324e8fae88eb/pstack/skills/principle-build-the-lever/SKILL.md",
+    "source_sha256": "753d81cf9ca2a4e9d1f057429f0c63c9c622e6022dd877ec97ec15f442076aac",
+    "mode": "dot-runtime-adapter"
+  },
+  "principle-encode-lessons-in-structure": {
+    "source": "https://github.com/cursor/plugins/blob/6ddd43568b1b1629fa4a51a7e834324e8fae88eb/pstack/skills/principle-encode-lessons-in-structure/SKILL.md",
+    "source_sha256": "228963799189f481827d6f28065f278bc2008ffa37030b1234cbd5814d36b9e9",
+    "mode": "dot-runtime-adapter"
+  },
+  "principle-exhaust-the-design-space": {
+    "source": "https://github.com/cursor/plugins/blob/6ddd43568b1b1629fa4a51a7e834324e8fae88eb/pstack/skills/principle-exhaust-the-design-space/SKILL.md",
+    "source_sha256": "2de83d99f93f60ec6313455b0bc9aa9f0bfb93dd59f414f403691322db00d4db",
+    "mode": "dot-runtime-adapter"
+  },
+  "principle-experience-first": {
+    "source": "https://github.com/cursor/plugins/blob/6ddd43568b1b1629fa4a51a7e834324e8fae88eb/pstack/skills/principle-experience-first/SKILL.md",
+    "source_sha256": "58903529d733b1c1a7c9ccf127d45ef3c7d0d9f0b81164a4dc6b80efe6f2912b",
+    "mode": "dot-runtime-adapter"
+  },
+  "principle-explain-the-number": {
+    "source": "https://github.com/cursor/plugins/blob/6ddd43568b1b1629fa4a51a7e834324e8fae88eb/pstack/skills/principle-explain-the-number/SKILL.md",
+    "source_sha256": "e6a3f00991f4949cf18a0b5c77dd3126ca4402b8553f88c9c7905e577512676e",
+    "mode": "dot-runtime-adapter"
+  },
+  "principle-fix-root-causes": {
+    "source": "https://github.com/cursor/plugins/blob/6ddd43568b1b1629fa4a51a7e834324e8fae88eb/pstack/skills/principle-fix-root-causes/SKILL.md",
+    "source_sha256": "79afd7e67d8951203231f6f1ccfc7b4a1f30d8d6cdb68e92755c80012414dbeb",
+    "mode": "source-derived"
+  },
+  "principle-foundational-thinking": {
+    "source": "https://github.com/cursor/plugins/blob/6ddd43568b1b1629fa4a51a7e834324e8fae88eb/pstack/skills/principle-foundational-thinking/SKILL.md",
+    "source_sha256": "5c63eecf4b83ea5a99eda7a95a96cac0929d2dce7393d7089c83917bc12cf820",
+    "mode": "dot-runtime-adapter"
+  },
+  "principle-guard-the-context-window": {
+    "source": "https://github.com/cursor/plugins/blob/6ddd43568b1b1629fa4a51a7e834324e8fae88eb/pstack/skills/principle-guard-the-context-window/SKILL.md",
+    "source_sha256": "af0b9dd70b43628ce4a59a4d332e9d9ad055084e460f430e7a757495c627e81a",
+    "mode": "dot-runtime-adapter"
+  },
+  "principle-laziness-protocol": {
+    "source": "https://github.com/cursor/plugins/blob/6ddd43568b1b1629fa4a51a7e834324e8fae88eb/pstack/skills/principle-laziness-protocol/SKILL.md",
+    "source_sha256": "1be6e7a435f26a75a76eb848b9c3d611b9977d0f5822361753244da25ca3ca45",
+    "mode": "dot-runtime-adapter"
+  },
+  "principle-make-operations-idempotent": {
+    "source": "https://github.com/cursor/plugins/blob/6ddd43568b1b1629fa4a51a7e834324e8fae88eb/pstack/skills/principle-make-operations-idempotent/SKILL.md",
+    "source_sha256": "76ad0a99b6ff2a05a159accfeee48412d62f62774eb8d05bbff26a1f3aa3eab5",
+    "mode": "dot-runtime-adapter"
+  },
+  "principle-migrate-callers-then-delete-legacy-apis": {
+    "source": "https://github.com/cursor/plugins/blob/6ddd43568b1b1629fa4a51a7e834324e8fae88eb/pstack/skills/principle-migrate-callers-then-delete-legacy-apis/SKILL.md",
+    "source_sha256": "580ad9bb1a0994ecb924321ba49efc38a2f85c64e22c76fb133f57a78272a2e6",
+    "mode": "dot-runtime-adapter"
+  },
+  "principle-minimize-reader-load": {
+    "source": "https://github.com/cursor/plugins/blob/6ddd43568b1b1629fa4a51a7e834324e8fae88eb/pstack/skills/principle-minimize-reader-load/SKILL.md",
+    "source_sha256": "22d27deffb0a3726858d0d4b02d71acd4a3eb4d44e218bc89b66e49dc9823937",
+    "mode": "source-derived"
+  },
+  "principle-model-the-domain": {
+    "source": "https://github.com/cursor/plugins/blob/6ddd43568b1b1629fa4a51a7e834324e8fae88eb/pstack/skills/principle-model-the-domain/SKILL.md",
+    "source_sha256": "97c6214dc6a18b93177dda6429185a8640878b36ddee6ec9400c23a0eb9be2d8",
+    "mode": "dot-runtime-adapter"
+  },
+  "principle-never-block-on-the-human": {
+    "source": "https://github.com/cursor/plugins/blob/6ddd43568b1b1629fa4a51a7e834324e8fae88eb/pstack/skills/principle-never-block-on-the-human/SKILL.md",
+    "source_sha256": "05030a7a083c337676f793881b4e93cd218e8f1dd676529f56e6ac1d3efb8d1f",
+    "mode": "dot-runtime-adapter"
+  },
+  "principle-outcome-oriented-execution": {
+    "source": "https://github.com/cursor/plugins/blob/6ddd43568b1b1629fa4a51a7e834324e8fae88eb/pstack/skills/principle-outcome-oriented-execution/SKILL.md",
+    "source_sha256": "10eb91633aa570355ba4bb37088fcade2b22e498df7a58edc749e65bc5a78e2d",
+    "mode": "dot-runtime-adapter"
+  },
+  "principle-prove-it-works": {
+    "source": "https://github.com/cursor/plugins/blob/6ddd43568b1b1629fa4a51a7e834324e8fae88eb/pstack/skills/principle-prove-it-works/SKILL.md",
+    "source_sha256": "3d6c482e341974cfcb8d19ebf66fb1d4274d8673af35e36d3c231a6aa9e03f25",
+    "mode": "dot-runtime-adapter"
+  },
+  "principle-redesign-from-first-principles": {
+    "source": "https://github.com/cursor/plugins/blob/6ddd43568b1b1629fa4a51a7e834324e8fae88eb/pstack/skills/principle-redesign-from-first-principles/SKILL.md",
+    "source_sha256": "170e0a658783e43fee8ec5a8c2422a4abb8f69cef621dd1819a95910b8207034",
+    "mode": "dot-runtime-adapter"
+  },
+  "principle-separate-before-serializing-shared-state": {
+    "source": "https://github.com/cursor/plugins/blob/6ddd43568b1b1629fa4a51a7e834324e8fae88eb/pstack/skills/principle-separate-before-serializing-shared-state/SKILL.md",
+    "source_sha256": "2e5625d686b657e0b607c329fd8043bf50261b808239308fe4c6776e2817e95a",
+    "mode": "dot-runtime-adapter"
+  },
+  "principle-sequence-verifiable-units": {
+    "source": "https://github.com/cursor/plugins/blob/6ddd43568b1b1629fa4a51a7e834324e8fae88eb/pstack/skills/principle-sequence-verifiable-units/SKILL.md",
+    "source_sha256": "ab0cc331cf317c07bb0ed6dd13ee9f618338b36e4e851521977bc5c4a8d429e1",
+    "mode": "dot-runtime-adapter"
+  },
+  "principle-subtract-before-you-add": {
+    "source": "https://github.com/cursor/plugins/blob/6ddd43568b1b1629fa4a51a7e834324e8fae88eb/pstack/skills/principle-subtract-before-you-add/SKILL.md",
+    "source_sha256": "8c93bb9d1a7f38e2ef37655d93f0e790fa59903105af3d500cc8a663ebe45f3f",
+    "mode": "dot-runtime-adapter"
+  },
+  "principle-test-behavior-not-implementation": {
+    "source": "https://github.com/cursor/plugins/blob/6ddd43568b1b1629fa4a51a7e834324e8fae88eb/pstack/skills/principle-test-behavior-not-implementation/SKILL.md",
+    "source_sha256": "42afc1a2c7176363b6410cfde06a9fd3e96f5022ba86bdb8de4838ad65c2442d",
+    "mode": "dot-runtime-adapter"
+  },
+  "principle-type-system-discipline": {
+    "source": "https://github.com/cursor/plugins/blob/6ddd43568b1b1629fa4a51a7e834324e8fae88eb/pstack/skills/principle-type-system-discipline/SKILL.md",
+    "source_sha256": "9cd1ce345bc9d666c73c64c89c89164217b659aa4c4dde5600cbbe6f6e775461",
+    "mode": "source-derived"
+  },
+  "recall": {
+    "source": "https://github.com/cursor/plugins/blob/6ddd43568b1b1629fa4a51a7e834324e8fae88eb/pstack/skills/recall/SKILL.md",
+    "source_sha256": "1f4eda450650a7bd3948f44489a94f6c692f6a14ab9ce56ab9ed6f60c50e2258",
+    "mode": "dot-runtime-adapter"
+  },
+  "reflect": {
+    "source": "https://github.com/cursor/plugins/blob/6ddd43568b1b1629fa4a51a7e834324e8fae88eb/pstack/skills/reflect/SKILL.md",
+    "source_sha256": "6f6952f91514dc86257830da93a446c732a1af906f6acd5e5783dc587a29031e",
+    "mode": "dot-runtime-adapter"
+  },
+  "reframe": {
+    "source": "https://github.com/cursor/plugins/blob/6ddd43568b1b1629fa4a51a7e834324e8fae88eb/pstack/skills/reframe/SKILL.md",
+    "source_sha256": "1e2e8a11da838c9169dae6fb71257041cf4e91d58862d1629354648b9bd458f3",
+    "mode": "source-derived"
+  },
+  "setup-pstack": {
+    "source": "https://github.com/cursor/plugins/blob/6ddd43568b1b1629fa4a51a7e834324e8fae88eb/pstack/skills/setup-pstack/SKILL.md",
+    "source_sha256": "9347e6a17d41c92fd9d57e689c63d81defbd63df18dbcd5e9858ab03de5994ea",
+    "mode": "dot-runtime-adapter"
+  },
+  "sharpen": {
+    "source": "https://github.com/cursor/plugins/blob/6ddd43568b1b1629fa4a51a7e834324e8fae88eb/pstack/skills/sharpen/SKILL.md",
+    "source_sha256": "aac4f8e6a1ffd70e3763314db37d3c2eb0cfea08bc63e98907aca6dae0343031",
+    "mode": "source-derived"
+  },
+  "show-me-your-work": {
+    "source": "https://github.com/cursor/plugins/blob/6ddd43568b1b1629fa4a51a7e834324e8fae88eb/pstack/skills/show-me-your-work/SKILL.md",
+    "source_sha256": "ec29326ac20515f2941198205bec615320a55b21659692e19650530dbf217bde",
+    "mode": "dot-runtime-adapter"
+  },
+  "statechart": {
+    "source": "https://github.com/cursor/plugins/blob/6ddd43568b1b1629fa4a51a7e834324e8fae88eb/pstack/skills/statechart/SKILL.md",
+    "source_sha256": "2797da48cd8378b4667fca315d535f21340872763934db950b120ebb578f9e47",
+    "mode": "dot-runtime-adapter"
+  },
+  "swarm": {
+    "source": "https://github.com/cursor/plugins/blob/6ddd43568b1b1629fa4a51a7e834324e8fae88eb/pstack/skills/swarm/SKILL.md",
+    "source_sha256": "8558089df5320e4ddf61126ca3d638404341584c8307dd6d20f8984e5ae3bbd1",
+    "mode": "dot-runtime-adapter"
+  },
+  "tdd": {
+    "source": "https://github.com/cursor/plugins/blob/6ddd43568b1b1629fa4a51a7e834324e8fae88eb/pstack/skills/tdd/SKILL.md",
+    "source_sha256": "eeb868e2dfebee528d730a67d7b17498fac4bb85dec2e38bc5c5176aca4d5d2f",
+    "mode": "dot-runtime-adapter"
+  },
+  "teach": {
+    "source": "https://github.com/cursor/plugins/blob/6ddd43568b1b1629fa4a51a7e834324e8fae88eb/pstack/skills/teach/SKILL.md",
+    "source_sha256": "2c17f3c0a79536ca2fa3c20983def027ffd8abb4063d9bb3c97778b77557600d",
+    "mode": "dot-runtime-adapter"
+  },
+  "technical-writing": {
+    "source": "https://github.com/cursor/plugins/blob/6ddd43568b1b1629fa4a51a7e834324e8fae88eb/pstack/skills/technical-writing/SKILL.md",
+    "source_sha256": "0a620885599cdde5a0a31fa39878144c10f61c894b56bf4a9ff779496e718b14",
+    "mode": "source-derived"
+  },
+  "typescript-best-practices": {
+    "source": "https://github.com/cursor/plugins/blob/6ddd43568b1b1629fa4a51a7e834324e8fae88eb/pstack/skills/typescript-best-practices/SKILL.md",
+    "source_sha256": "ec1dac086d3708e5940d45d250c30a37dd953b4e3cb2ca0692f5851d7a039e27",
+    "mode": "source-derived"
+  },
+  "unslop": {
+    "source": "https://github.com/cursor/plugins/blob/6ddd43568b1b1629fa4a51a7e834324e8fae88eb/pstack/skills/unslop/SKILL.md",
+    "source_sha256": "2b823fd069e031c1420180be8e0d4f5e2fd25bf2c428049e5c835c59a489b5e0",
+    "mode": "source-derived"
+  },
+  "why": {
+    "source": "https://github.com/cursor/plugins/blob/6ddd43568b1b1629fa4a51a7e834324e8fae88eb/pstack/skills/why/SKILL.md",
+    "source_sha256": "6b65b3180f1f1bd3b696d7933daf900747410c82931d220a3f57a98addb1c0fd",
+    "mode": "source-derived"
+  }
+}
