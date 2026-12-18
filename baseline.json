@@ -1,0 +1,27 @@
+{
+  "repo": "cursor/plugins",
+  "path": "pstack",
+  "sha": "6ddd43568b1b1629fa4a51a7e834324e8fae88eb",
+  "tree": "defc4895e1ba72b7192d051a9560ee9d0c6ad363",
+  "upstream_version": "0.15.51",
+  "port_version": "0.1.0",
+  "skills": [
+    "architect",
+    "blast-radius",
+    "bro",
+    "how",
+    "in-your-own-words",
+    "principle-boundary-discipline",
+    "principle-fix-root-causes",
+    "principle-minimize-reader-load",
+    "principle-type-system-discipline",
+    "reframe",
+    "sharpen",
+    "teach",
+    "technical-writing",
+    "typescript-best-practices",
+    "unslop",
+    "why"
+  ],
+  "archive_sha256": "51c0d6f7dd2f38fc6601e3f7354601896ef85ed2e5bced171ef5692052322e5a"
+}
